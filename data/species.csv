@@ -1,0 +1,25 @@
+id,country,common_name,scientific_name,designation,iucn_code,iucn_year,trend,trend_basis
+1,India,Bengal tiger,Panthera tigris,National animal,EN,2022,Increasing,India estimates 2006-2022
+2,China,Giant panda,Ailuropoda melanoleuca,"National symbol (de facto)",VU,2016,Increasing,IUCN 2016
+3,United States,Bald eagle,Haliaeetus leucocephalus,"National bird and emblem",LC,,Increasing,USFWS 2009-2019
+4,Indonesia,Komodo dragon,Varanus komodoensis,One of the national animals,EN,2021,Fluctuating,Park counts 2018-2024
+5,Pakistan,Markhor,Capra falconeri,National animal,NT,2015,Increasing,IUCN Pakistan official (2023 news)
+6,Bangladesh,Bengal tiger,Panthera tigris,National animal,EN,2022,Increasing,Sundarbans surveys 2015-2024
+7,Malaysia,Malayan tiger,Panthera tigris,National animal,CR,,Decreasing,Dhaka Tribune report
+8,Oman,Arabian oryx,Oryx leucoryx,National animal,NT,2026,Increasing,IUCN December 2026 update
+9,Jordan,Arabian oryx,Oryx leucoryx,National animal,NT,2026,Increasing,IUCN December 2026 update
+10,United Arab Emirates,Arabian oryx,Oryx leucoryx,National animal,NT,2026,Increasing,IUCN December 2026 update
+11,Qatar,Arabian oryx,Oryx leucoryx,National animal,NT,2026,Increasing,IUCN December 2026 update
+12,Bahrain,Arabian oryx,Oryx leucoryx,National animal,NT,2026,Increasing,IUCN December 2026 update
+13,Peru,Vicuña,Vicugna vicugna,National emblem,LC,,Increasing,National Vicuña Census 2025
+14,Thailand,Asian elephant,Elephas maximus,National animal,EN,,Increasing,Thai government estimates
+15,New Zealand,Kiwi,Apteryx spp.,National symbol,VU,,Decreasing,DOC (status varies by species)
+16,Australia,Red kangaroo,Osphranter rufus,National emblem,LC,,Not verified,Status from background knowledge; verify
+17,Bhutan,Takin,Budorcas taxicolor,National animal,VU,,Not verified,Status from background knowledge; verify
+18,South Africa,Springbok,Antidorcas marsupialis,National animal,LC,,Not verified,Status from background knowledge; verify
+19,Uganda,Grey crowned crane,Balearica regulorum,National bird,EN,,Not verified,Status from background knowledge; verify
+20,Madagascar,Ring-tailed lemur,Lemur catta,National symbol,EN,,Not verified,Status from background knowledge; verify
+21,Mauritius,Dodo,Raphus cucullatus,National emblem,EX,,Not verified,Status from background knowledge; verify
+22,Guatemala,Resplendent quetzal,Pharomachrus mocinno,National bird,NT,,Not verified,Status from background knowledge; verify
+23,Chile,South Andean deer,Hippocamelus bisulcus,National emblem,EN,,Not verified,Status from background knowledge; verify
+24,Colombia,Andean condor,Vultur gryphus,National bird,VU,,Not verified,Status from background knowledge; verify

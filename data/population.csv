@@ -1,0 +1,30 @@
+species_id,year,estimate,scope,source,url
+1,2006,1411,India,NTCA / PIB,https://pib.gov.in/PressReleasePage.aspx?PRID=2076921
+1,2010,1706,India,NTCA / PIB,https://pib.gov.in/PressReleasePage.aspx?PRID=2076921
+1,2014,2226,India,NTCA / PIB,https://pib.gov.in/PressReleasePage.aspx?PRID=2076921
+1,2018,2967,India,NTCA / PIB,https://pib.gov.in/PressReleasePage.aspx?PRID=2076921
+1,2022,3682,India,NTCA / PIB,https://pib.gov.in/PressReleasePage.aspx?PRID=2076921
+2,2003,1596,China (wild),3rd national survey via National Geographic,https://www.nationalgeographic.com/animals/article/150302-giant-pandas-animals-science-conservation-china
+2,2013,1864,China (wild),4th national survey via SCMP,https://www.scmp.com/news/china/policies-politics/article/1960732/global-nature-conservation-group-assess-status-giant
+3,2009,72434,US lower 48,USFWS figure via WorldAtlas,https://animals.worldatlas.com/conservation/how-many-bald-eagles-live-in-the-lower-48-now.html
+3,2019,316700,US lower 48,USFWS 2020 Update,https://www.fws.gov/media/157107
+4,2018,2897,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2019,3022,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2020,3163,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2021,3303,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2022,3156,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2023,3396,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+4,2024,3270,Komodo National Park,Government counts via Mongabay Indonesia,https://mongabay.co.id/2026/10/10/fakta-dan-ancaman-komodo-di-habitatnya/
+5,2014,5808,Global (mature individuals),IUCN Red List assessment,https://www.iucnredlist.org/species/3787
+6,2015,106,Bangladesh Sundarbans,Forest Department surveys via Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/416498/bangladesh-s-sundarbans-trail-global-tiger
+6,2018,114,Bangladesh Sundarbans,Forest Department surveys via Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/416498/bangladesh-s-sundarbans-trail-global-tiger
+6,2024,125,Bangladesh Sundarbans,Forest Department surveys via Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/416498/bangladesh-s-sundarbans-trail-global-tiger
+7,2026,150,Malaysia: fewer than 150 (year of report),Dhaka Tribune,https://www.dhakatribune.com/amp/bangladesh/416498/bangladesh-s-sundarbans-trail-global-tiger
+8,2026,1200,"Global: more than 1,200 mature",IUCN update via Euronews,https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back
+9,2026,1200,"Global: more than 1,200 mature",IUCN update via Euronews,https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back
+10,2026,1200,"Global: more than 1,200 mature",IUCN update via Euronews,https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back
+11,2026,1200,"Global: more than 1,200 mature",IUCN update via Euronews,https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back
+12,2026,1200,"Global: more than 1,200 mature",IUCN update via Euronews,https://euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back
+13,2025,364467,Peru,SERFOR census via Andina,https://andina.pe/ingles/noticia-peru-records-over-364000-vicunas-across-16-regions-as-of-the-end-of-2025-1100043.aspx
+14,2024,4013,"Thailand: low end of 4,013-4,422",Dept of National Parks via The Star,https://thestar.com.my/aseanplus/aseanplus-news/2024/12/22/wild-elephants-in-thailand-caused-227-deaths-in-12-years-efforts-to-address-this-intensify
+15,2026,70000,"New Zealand: about (page undated, year read)",Dept of Conservation,https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/facts
